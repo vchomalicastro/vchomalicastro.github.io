@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://vicentechomalicastro.com/</loc>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/portrait.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://vicentechomalicastro.com/physics/</loc>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/bdnk-sapinnacto.webp</image:loc></image:image>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/mhd.webp</image:loc></image:image>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/phonons.webp</image:loc></image:image>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/talk-argonne-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/talk-qstate-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/talk-umayor-2024.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://vicentechomalicastro.com/philosophy/</loc>
+
+  </url>
+  <url>
+    <loc>https://vicentechomalicastro.com/mathematics/</loc>
+
+  </url>
+  <url>
+    <loc>https://vicentechomalicastro.com/publications/</loc>
+
+  </url>
+  <url>
+    <loc>https://vicentechomalicastro.com/about/</loc>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/portrait.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://vicentechomalicastro.com/cv/</loc>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/talk-argonne-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/talk-qstate-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/talk-umayor-2024.jpg</image:loc></image:image>
+    <image:image><image:loc>https://vicentechomalicastro.com/images/spsboard.webp</image:loc></image:image>
+  </url>
+</urlset>
