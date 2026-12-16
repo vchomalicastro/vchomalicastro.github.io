@@ -6,3 +6,5 @@ The website is served as static HTML by GitHub Pages. Each section has its own c
 Shared styles and interactive features are in `css/styles.css` and `js/site.js`. Navigation and the footer are repeated on each page; update all seven if changing either. Use root-relative URLs for internal links and assets. Keep `sitemap.xml` synchronized with canonical page URLs and public image references. The homepage redirects older `#physics`, `#cv/service`, and other legacy hash routes to their new URLs.
 
 The original image files in `images/` are shared by all pages. Preserve their original resolution.
+
+Google Search Console ownership is verified using the homepage meta tag; preserve that tag. The standard Google Analytics 4 stream uses `js/analytics.js` and `css/analytics.css` on every page. The tag only loads after the visitor explicitly allows analytics. `privacy/index.html` provides notice and preference controls; it is intentionally not indexed or included in the academic sitemap. If editing the navigation, footer, or analytics controls, update all eight HTML files.

@@ -1,0 +1,12 @@
+/* Optional, non-blocking privacy controls matching the site's existing palette. */
+.analytics-notice{position:fixed;z-index:45;right:20px;bottom:20px;width:min(390px,calc(100vw - 40px));max-height:calc(100dvh - 40px);overflow:auto;padding:20px;background:var(--panel);border:1px solid var(--line);box-shadow:0 12px 40px #0007}
+.analytics-notice h2{font-size:21px;margin-bottom:8px}
+.analytics-notice p{font-size:13px;line-height:1.6}
+.analytics-notice p a,.privacy-prose a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.analytics-actions{display:flex;gap:10px;margin-top:14px}
+.analytics-actions button{flex:1;justify-content:center;min-width:0}
+.privacy-prose{max-width:800px}
+.privacy-prose h2{margin-top:30px}
+@media(max-width:540px){.analytics-notice{right:12px;bottom:12px;width:calc(100vw - 24px);max-height:calc(100dvh - 24px);padding:16px}}
+
+@media print{.analytics-notice{display:none!important}}
