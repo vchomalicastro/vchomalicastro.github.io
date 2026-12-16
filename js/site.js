@@ -28,3 +28,17 @@ function loadTalkPhotos(){
  });
 }
 window.addEventListener('hashchange',loadTalkPhotos);loadTalkPhotos();
+
+// Accessible, reusable in-page image viewer.
+const viewer=q('#imageViewer'), viewerImage=q('#viewerImage');
+let returnFocus=null;
+function showImage(trigger){const img=trigger.matches('img')?trigger:trigger.querySelector('img');const src=trigger.matches('a')?trigger.getAttribute('href'):img?.currentSrc||img?.src;if(!src||!img)return;returnFocus=trigger;viewerImage.src=src;viewerImage.alt=img.alt||'Enlarged image';viewer.showModal();viewer.querySelector('.image-close').focus();}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-lightbox]');if(!t)return;if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();showImage(t);});
+document.addEventListener('keydown',e=>{const t=e.target.closest('img[data-lightbox]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showImage(t);}});
+viewer.querySelector('.image-close').addEventListener('click',()=>viewer.close());
+viewer.addEventListener('click',e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close();}});
+viewer.addEventListener('close',()=>{viewerImage.removeAttribute('src');if(returnFocus?.isConnected)returnFocus.focus();returnFocus=null;});
+window.addEventListener('hashchange',()=>{if(viewer.open)viewer.close();});
+// Optional SPS board photograph: no broken-image placeholder before the image is uploaded.
+function loadBoardPhoto(){if(current!=='cv')return;const img=q('.cv-board img[data-src]');if(!img)return;img.addEventListener('load',()=>img.closest('a').hidden=false,{once:true});img.addEventListener('error',()=>img.closest('a').hidden=true,{once:true});img.src=img.dataset.src;delete img.dataset.src;}
+window.addEventListener('hashchange',loadBoardPhoto);loadBoardPhoto();

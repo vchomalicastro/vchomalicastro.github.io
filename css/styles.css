@@ -43,7 +43,7 @@
 /* Publications, project figures and monogram refinements. */
 .logo,.portrait-mark{letter-spacing:normal}
 .logo .logo-dot-first,.portrait-mark .logo-dot-first{display:inline-block;margin-left:-2pt;color:inherit}
-.logo .logo-dot-last,.portrait-mark .logo-dot-last{display:inline-block;margin-left:2pt;color:var(--gold)}
+.logo .logo-dot-last,.portrait-mark .logo-dot-last{display:inline-block;margin-left:0.5pt;color:var(--gold)}
 .publication-profiles{margin-top:24px}
 [data-page="publications"] .content>.publication:first-child{border-top:0;padding-top:0}
 .pub-abstract{margin:18px 0 12px}
@@ -53,3 +53,19 @@
 .project-figure img{display:block;width:100%;height:auto}
 .project-links{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;margin-top:auto}
 .project .project-links .text-link{margin-top:0}
+
+/* Image viewer and CV photographs */
+[data-lightbox]{cursor:zoom-in}
+.image-dialog{position:fixed;inset:0;max-width:min(95vw,1500px);max-height:94vh;width:max-content;height:max-content;margin:auto;padding:38px 12px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ivory);overflow:visible;box-shadow:0 15px 70px #000a}
+.image-dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(4px)}
+.image-dialog img{display:block;max-width:min(90vw,1474px);max-height:calc(90vh - 50px);width:auto;height:auto;object-fit:contain}
+.image-close{position:absolute;right:10px;top:2px;border:0;background:transparent;font-size:29px;line-height:1.1;color:var(--ivory);padding:0 4px}
+body:has(.image-dialog[open]){overflow:hidden}
+.cv-photo-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0}
+.cv-photo{display:block;overflow:hidden;border:1px solid var(--line);width:100%;background:var(--panel)}
+.cv-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.cv-photo-row .cv-photo{aspect-ratio:3/2}
+.cv-board{max-width:650px;margin-top:18px}.cv-board img{height:auto}
+.cv-bullets a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.additional-talk{margin-top:24px;padding:18px 0;border-top:1px solid var(--line)}.additional-talk h3{font-size:23px;margin:5px 0}.additional-talk p{font-size:14px}
+@media(max-width:650px){.cv-photo-row{gap:6px}.image-dialog{padding:36px 6px 6px}.image-dialog img{max-width:91vw}}
