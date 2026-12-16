@@ -39,3 +39,17 @@
 
 /* Three talks, in reverse chronological order. */
 @media(min-width:1050px){.talk-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.talk-card figcaption{padding:20px}.talk-card h3{font-size:23px}}
+
+/* Publications, project figures and monogram refinements. */
+.logo,.portrait-mark{letter-spacing:normal}
+.logo .logo-dot-first,.portrait-mark .logo-dot-first{display:inline-block;margin-left:-2pt;color:inherit}
+.logo .logo-dot-last,.portrait-mark .logo-dot-last{display:inline-block;margin-left:2pt;color:var(--gold)}
+.publication-profiles{margin-top:24px}
+[data-page="publications"] .content>.publication:first-child{border-top:0;padding-top:0}
+.pub-abstract{margin:18px 0 12px}
+.pub-abstract h3{font:600 13px/1.5 var(--sans);margin-bottom:7px;color:var(--ivory)}
+.pub-abstract .abstract-credit{font-size:11px;color:var(--dim);margin-top:8px}
+.project-figure{display:block;width:100%;border:10pt solid #fff;background:#fff;overflow:hidden;margin:3px 0 0}
+.project-figure img{display:block;width:100%;height:auto}
+.project-links{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;margin-top:auto}
+.project .project-links .text-link{margin-top:0}
