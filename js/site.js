@@ -22,7 +22,7 @@ async function loadMathProblems(){
     const index=await indexResponse.json();
     if(!Array.isArray(index.order)||!index.order.length||new Set(index.order).size!==index.order.length||!index.order.every(name=>/^[a-z0-9][a-z0-9-]*\.html$/.test(name)))throw new Error('Invalid puzzle index');
     const cards=await Promise.all(index.order.map(async name=>{
-      const response=await fetch('/mathematics/problems/'+name);
+      const response=await fetch('/mathematics/problems/'+name,{cache:'no-cache'});
       if(!response.ok)throw new Error('Could not load '+name);
       const doc=new DOMParser().parseFromString(await response.text(),'text/html');
       const card=doc.body.firstElementChild;
@@ -54,7 +54,7 @@ function initInfection(){
     next.forEach(i=>{infected.add(i);age[i]=step});
   }
   const cells=age.map((a,i)=>{const cell=document.createElement('span');cell.className='infection-cell'+((Math.floor(i/8)+i%8)%2?' dark':'')+(a===0?' seed':'');cell.setAttribute('aria-hidden','true');grid.appendChild(cell);return cell});
-  const lastStage=Math.max(...age.filter(Number.isFinite)),stepFrames=14,holdFrames=100,cycle=(lastStage+1)*stepFrames+holdFrames,start=frame;
+  const lastStage=Math.max(...age.filter(Number.isFinite)),stepFrames=17.5,holdFrames=100,cycle=(lastStage+1)*stepFrames+holdFrames,start=frame;
   let shown=-1;
   infectionDemo={update(current){const stage=Math.min(lastStage,Math.floor(((current-start)%cycle)/stepFrames));if(stage===shown)return;shown=stage;cells.forEach((cell,i)=>cell.classList.toggle('on',age[i]<=stage))}};
   infectionDemo.update(frame);
